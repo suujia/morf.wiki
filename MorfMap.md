@@ -14,26 +14,26 @@ Profit 25% each $
 50% Profit all goes to Mitchell
 
 
-Week 1:
+## Week 1:
 - [ ] clean audio data 
 - [ ] convert audio data into wave signals
 - [ ] do fourier transform into spectral 2d graph (ASAP)
 - [ ] read till slide 16
       https://docs.google.com/presentation/d/1aFIVo0Q0xU47RKyYCI3wcaInWuy5rkvLiqnl9atSQU8/edit?usp=sharing
 
-Week 2:
+## Week 2:
 
-Week 3: 
+## Week 3: 
 
-Week 4: 
+## Week 4: 
 
-Week 5: 
+## Week 5: 
 
-Week 6: 
+## Week 6: 
 
-Week 7: 
+## Week 7: 
 
-Week 8: 
+## Week 8: 
 - [ ] prediction accuracy above random
 - [ ] 
 - [ ] 
