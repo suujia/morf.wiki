@@ -8,10 +8,9 @@ Make project
 - do fourier transform into spectral 2d graph (ASAP)
 - image recognition (big)
  
-Profit 25% each $ 
 25% each fame 
 25% each knowledge
-50% Profit all goes to Mitchell
+50% Profit goes to Mitchell
 
 
 ## Week 1:
