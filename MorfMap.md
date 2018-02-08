@@ -18,7 +18,8 @@ Week 1:
 - [ ] clean audio data 
 - [ ] convert audio data into wave signals
 - [ ] do fourier transform into spectral 2d graph (ASAP)
-- [ ] https://docs.google.com/presentation/d/1aFIVo0Q0xU47RKyYCI3wcaInWuy5rkvLiqnl9atSQU8/edit?usp=sharing
+- [ ] read till slide 16
+      https://docs.google.com/presentation/d/1aFIVo0Q0xU47RKyYCI3wcaInWuy5rkvLiqnl9atSQU8/edit?usp=sharing
 
 Week 2:
 
