@@ -15,6 +15,7 @@ Profit 25% each $
 
 
 ## Week 1:
+- [ ] save data on some computer where everybody is able to access
 - [ ] clean audio data 
 - [ ] convert audio data into wave signals
 - [ ] do fourier transform into spectral 2d graph (ASAP)
