@@ -17,8 +17,9 @@ Make project
 - [ ] save data on some computer where everybody is able to access
       https://github.com/gveres/donateacry-corpus
 - [ ] clean audio data 
-- [ ] convert audio data into wave signals
-- [ ] do fourier transform into spectral 2d graph (ASAP)
+- [x] convert audio data into wave signals
+- [x] do fourier transform into spectral 2d graph (ASAP)
+- [ ] add loop to process all audio files and save it somewhere
 - [ ] read till slide 16
       https://docs.google.com/presentation/d/1aFIVo0Q0xU47RKyYCI3wcaInWuy5rkvLiqnl9atSQU8/edit?usp=sharing
 
