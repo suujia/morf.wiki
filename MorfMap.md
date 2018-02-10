@@ -15,6 +15,7 @@ Make project
 
 ## Week 1:
 - [ ] save data on some computer where everybody is able to access
+      https://github.com/gveres/donateacry-corpus
 - [ ] clean audio data 
 - [ ] convert audio data into wave signals
 - [ ] do fourier transform into spectral 2d graph (ASAP)
