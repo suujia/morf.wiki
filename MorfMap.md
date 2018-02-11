@@ -25,7 +25,7 @@ Make project
       https://docs.google.com/presentation/d/1aFIVo0Q0xU47RKyYCI3wcaInWuy5rkvLiqnl9atSQU8/edit?usp=sharing
 
 ## Week 2:
-- [ ] perform MFCC
+- [ ] perform MFCC (maybe? maybe not?)
 - [ ] normalising + filtering the sound data to remove noise (gaussian filtering or whatnot?)
 ## Week 3: 
 
