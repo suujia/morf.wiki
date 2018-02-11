@@ -27,6 +27,7 @@ Make project
 ## Week 2:
 - [ ] perform MFCC (maybe? maybe not?)
 - [ ] normalising + filtering the sound data to remove noise (gaussian filtering or whatnot?)
+      http://www.animalsoundarchive.org/RefSys/Nips4b2013NotesAndSourceCode/WorkingNotes_Mario.pdf
 ## Week 3: 
 
 ## Week 4: 
